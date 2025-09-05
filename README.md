@@ -13,20 +13,3 @@ node problema1.js
 node problema2.js
 node problema3.js
 node problema4.js list
-
-## Cómo manejar el ejercicio 4
-
-## Listar usuarios
-node problema4.js list
-
-## Agregar usuario
-node problema4.js add "Nombre Completo" correo@dominio.com
-
-## Actualizar usuario
-node problema4.js update correo@dominio.com campo nuevo_valor
-## Ejemplo
-node problema4.js update ana@example.com nombre "Ana P."
-
-## Eliminar usuario
-node problema4.js delete correo@dominio.com
-
